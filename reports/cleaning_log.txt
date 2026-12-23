@@ -1,0 +1,42 @@
+==============================================================================
+DAY 2 - DATA CLEANING
+==============================================================================
+
+Cleaning 01_fund_master.csv
+  -> clean_fund_master.csv                  40 rows x 15 cols
+Cleaning 02_nav_history.csv
+  rows in=46000  out=46000  (ffilled 0 holiday NAVs)
+  date range: 2022-01-03 .. 2026-05-29
+  -> clean_nav.csv                       46000 rows x 4 cols
+
+Cleaning 03_aum_by_fund_house.csv
+  -> clean_aum.csv                          90 rows x 5 cols
+
+Cleaning 04_monthly_sip_inflows.csv
+  -> clean_sip_inflows.csv                  48 rows x 6 cols
+
+Cleaning 05_category_inflows.csv
+  -> clean_category_inflows.csv            144 rows x 3 cols
+
+Cleaning 06_industry_folio_count.csv
+  -> clean_folio_count.csv                  21 rows x 6 cols
+
+Cleaning 07_scheme_performance.csv
+  rows in=40  out=40
+  negative Sharpe funds : 0
+  out-of-range expenses : 0
+  -> clean_performance.csv                  40 rows x 21 cols
+
+Cleaning 08_investor_transactions.csv
+  rows in=32778  out=32778
+  transaction_type counts: {'SIP': 19716, 'Lumpsum': 8095, 'Redemption': 4967}
+  invalid KYC values corrected/flagged: 0
+  KYC split: {'Verified': 30146, 'Pending': 2632}
+  -> clean_transactions.csv              32778 rows x 13 cols
+
+Cleaning 09_portfolio_holdings.csv
+  -> clean_portfolio_holdings.csv          322 rows x 8 cols
+
+Cleaning 10_benchmark_indices.csv
+  indices: ['BSE_SMALLCAP', 'CRISIL_GILT', 'CRISIL_LIQUID', 'NIFTY100', 'NIFTY50', 'NIFTY500', 'NIFTY_MIDCAP150']
+  -> clean_benchmark_indices.csv          8050 rows x 3 cols

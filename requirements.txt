@@ -1,0 +1,15 @@
+# Bluestock Fintech — Mutual Fund Analytics Platform
+# Python 3.10+
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.12
+plotly>=5.0
+SQLAlchemy>=2.0
+scipy>=1.10
+requests>=2.30
+jupyterlab>=4.0
+reportlab>=4.0
+python-pptx>=1.0
+nbformat>=5.0
+openpyxl>=3.0

@@ -1,0 +1,31 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Databases (regenerate with python scripts/load_database.py)
+*.db
+*.sqlite
+*.sqlite3
+
+# Temp / scratch files
+*.tmp
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large generated artefacts are reproducible from source data
+reports/Final_Report.pdf
+reports/Bluestock_MF_Presentation.pptx
